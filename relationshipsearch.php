@@ -134,10 +134,10 @@ function relationshipsearch_civicrm_alterSettingsFolders(&$metaDataFolders = NUL
 }
 
 function relationshipsearch_civicrm_alterAPIPermissions($entity, $action, &$params, &$permissions) {
-  $permissions['active_relationship']['get'] = array(
+  $permissions['active_relationship']['get'] = [
     'access CiviCRM',
     'view all contacts',
-  );
+  ];
 }
 
 /**

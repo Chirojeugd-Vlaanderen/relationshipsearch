@@ -26,12 +26,12 @@
  * @see http://wiki.civicrm.org/confluence/display/CRMDOC/API+Architecture+Standards
  */
 function _civicrm_api3_active_relationship_Get_spec(&$spec) {
-  $spec['active_on'] = array(
+  $spec['active_on'] = [
     'name' => 'active_on',
     'title' => 'Date for which to search active relationships',
     'type' => CRM_Utils_Type::T_DATE,
     'api.required' => 1,
-  );
+  ];
 }
 
 /**
@@ -53,13 +53,13 @@ function civicrm_api3_active_relationship_Get($params) {
   ";
 
   // hmmm. This is the same as in the function above. That should be fixed.
-  $extraFields = array(
-    'active_on' => array(
+  $extraFields = [
+    'active_on' => [
       'name' => 'active_on',
       'type' => CRM_Utils_Type::T_DATE,
       'title' => 'Date for which to search active relationships',
-    ),
-  );
+    ],
+  ];
 
   $result = CRM_Queryapitools_Tools::BasicGet(
     $sql,
